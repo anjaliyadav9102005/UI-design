@@ -196,13 +196,18 @@ header{
 }
 
 .product-container{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:25px;
+    display:flex;
+    gap:20px;
+    overflow-x:auto;    
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding-bottom:15px;
 }
-
 .product{
-    background:#fff;
+    min-width:260px;   
+    max-width:260px;
+    flex-shrink:0;
+    background: linear-gradient(145deg, #efe2e5, #ebc1db);
     border-radius:15px;
     overflow:hidden;
     text-align:center;
@@ -222,6 +227,7 @@ header{
 
 .product h3{
     margin:15px 0;
+    font-size: 15px;
 }
 
 .product p{
@@ -244,6 +250,217 @@ header{
 .product button:hover{
     background:#222;
 }
+
+
+/* cosmetics */
+
+.cosmetics{
+    width:90%;
+    margin:60px auto;
+}
+
+.cosmetics h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.cosmetic-container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;    
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding-bottom:15px;
+}
+.cosmetic{
+    min-width:260px;   
+    max-width:260px;
+    flex-shrink:0;
+    background: linear-gradient(145deg, #efe2e5, #ebc1db);
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.cosmetic:hover{
+    transform:scale(1.05);
+}
+
+.cosmetic img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.cosmetic h3{
+    margin:15px 0;
+    font-size: 15px;
+}
+
+.cosmetic p{
+    color:black;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.cosmetic button{
+    margin:20px;
+    padding:12px 30px;
+    border:none;
+    background:#ff3f6c;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cosmetic button:hover{
+    background:#222;
+}
+
+/* jwellery */
+.products{
+    width:90%;
+    margin:60px auto;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.product-container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;    
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding-bottom:15px;
+}
+.product{
+    min-width:260px;   
+    max-width:260px;
+    flex-shrink:0;
+    background: linear-gradient(145deg, #efe2e5, #ebc1db);
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product:hover{
+    transform:scale(1.05);
+}
+
+.product img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product h3{
+    margin:15px 0;
+    font-size: 15px;
+}
+
+.product p{
+    color:black;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.product button{
+    margin:20px;
+    padding:12px 30px;
+    border:none;
+    background:#ff3f6c;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.product button:hover{
+    background:#222;
+}
+
+
+/* cosmetics */
+
+.jwelleries{
+    width:90%;
+    margin:60px auto;
+}
+
+.jwelleries h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.jwellery-container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;    
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding-bottom:15px;
+}
+.jwellery{
+    min-width:260px;   
+    max-width:260px;
+    flex-shrink:0;
+    background: linear-gradient(145deg, #efe2e5, #ebc1db);
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.jwellery:hover{
+    transform:scale(1.05);
+}
+
+.jwellery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.jwellery h3{
+    margin:15px 0;
+    font-size: 15px;
+}
+
+.jwellery p{
+    color:black;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.jwellery button{
+    margin:20px;
+    padding:12px 30px;
+    border:none;
+    background:#ff3f6c;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.jwellery button:hover{
+    background:#222;
+}
+
+
+
 
 /* Footer */
 
